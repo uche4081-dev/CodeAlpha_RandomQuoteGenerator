@@ -74,21 +74,6 @@ Only install Expo Go from the official Expo website or Google Play. The `--tunne
 - Favourite quotes are held in React state for the current session. They are not permanently stored after the app closes.
 - React Native's `Share` API opens the device's native sharing options.
 
-## GitHub
-
-Create a GitHub repository named `CodeAlpha_RandomQuoteGenerator`. Then run these commands from the project folder:
-
-```bash
-git init
-git add .
-git commit -m "Build Momentum random quote app with Expo"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/CodeAlpha_RandomQuoteGenerator.git
-git push -u origin main
-```
-
-Replace `YOUR-USERNAME` with your GitHub username. Make sure `node_modules/` and `.expo/` are excluded by `.gitignore`; do not upload the `node_modules` folder.
-
 ## Quote attribution
 
 The quote collection consists of original reflections written for this project and is labelled as such rather than attributed to public figures.
