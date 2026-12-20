@@ -94,5 +94,3 @@ Replace `YOUR-USERNAME` with your GitHub username. Make sure `node_modules/` and
 The quote collection consists of original reflections written for this project and is labelled as such rather than attributed to public figures.
 
 ---
-
-Developed as part of the CodeAlpha Random Quote Generator project.
