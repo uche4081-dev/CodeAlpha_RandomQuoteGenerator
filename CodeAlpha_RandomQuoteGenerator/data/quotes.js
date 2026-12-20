@@ -1,0 +1,28 @@
+// Original reflections written for this project. These are not attributed to public figures.
+
+export const quotes = [
+  { id: 1, text: "You do not need to see the whole staircase. You only need the courage to take the next step.", author: "Original reflection", category: "Growth" },
+  { id: 2, text: "Progress is still progress, even when nobody else can see it.", author: "Original reflection", category: "Growth" },
+  { id: 3, text: "Do not let one difficult chapter convince you that your whole story is over.", author: "Original reflection", category: "Resilience" },
+  { id: 4, text: "Discipline is choosing what matters most over what feels easiest right now.", author: "Original reflection", category: "Discipline" },
+  { id: 5, text: "Your past can explain your starting point, but it does not have to decide your destination.", author: "Original reflection", category: "Resilience" },
+  { id: 6, text: "Growth often begins the moment you stop making excuses for the things you can change.", author: "Original reflection", category: "Growth" },
+  { id: 7, text: "A meaningful life is built through small choices made with intention.", author: "Original reflection", category: "Life" },
+  { id: 8, text: "Rest is not giving up. Sometimes it is how you prepare to continue.", author: "Original reflection", category: "Life" },
+  { id: 9, text: "You can be proud of how far you have come and still be hungry for where you are going.", author: "Original reflection", category: "Growth" },
+  { id: 10, text: "Failure is information. Learn from it, adjust your approach, and keep moving.", author: "Original reflection", category: "Resilience" },
+  { id: 11, text: "Do not measure your beginning against someone else’s middle.", author: "Original reflection", category: "Confidence" },
+  { id: 12, text: "The person you become is shaped by what you repeatedly choose to do.", author: "Original reflection", category: "Discipline" },
+  { id: 13, text: "Purpose is not always discovered in one moment; sometimes it is built through consistent action.", author: "Original reflection", category: "Life" },
+  { id: 14, text: "Be patient with the process, but honest about the effort you are giving it.", author: "Original reflection", category: "Discipline" },
+  { id: 15, text: "A setback can change your route without taking away your destination.", author: "Original reflection", category: "Resilience" },
+  { id: 16, text: "Confidence grows when you keep promises to yourself.", author: "Original reflection", category: "Confidence" },
+  { id: 17, text: "You cannot control every outcome, but you can take responsibility for your next decision.", author: "Original reflection", category: "Life" },
+  { id: 18, text: "Do not wait until you feel ready to begin. Let beginning teach you what readiness feels like.", author: "Original reflection", category: "Confidence" },
+  { id: 19, text: "Success means little if reaching it costs you the values that made the journey worthwhile.", author: "Original reflection", category: "Life" },
+  { id: 20, text: "Even a slow step forward is a decision not to remain where you are.", author: "Original reflection", category: "Growth" },
+  { id: 21, text: "Love is not only what you say; it is the care you choose to show consistently.", author: "Original reflection", category: "Love" },
+  { id: 22, text: "Be gentle with yourself while you are becoming someone you have never been before.", author: "Original reflection", category: "Love" },
+  { id: 23, text: "You deserve relationships where kindness is given freely and respect is never negotiated.", author: "Original reflection", category: "Love" },
+  { id: 24, text: "A brave life is not free from fear; it is shaped by what you choose despite it.", author: "Original reflection", category: "Confidence" },
+];
